@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Manim / render outputs
+media/
+videos/
+images/
+*.mp4
+*.mov
+*.webm
+*.gif
+
+# Audio / generated assets
+*.wav
+*.mp3
+*.srt
+*.vtt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
